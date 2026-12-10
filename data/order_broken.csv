@@ -1,0 +1,3 @@
+"order_id","person_id","order_date","status","total_amount","currency","payment_method","shipping_method","notes"
+1,10,"2024-01-01","Delivered","не число","USD","paypal","standard",""
+2,11,"2024-01-02","Delivered","12.50","USD","paypal","standard",""
